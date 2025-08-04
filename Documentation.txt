@@ -1,0 +1,28 @@
+The calculator.c program implements a simple calculator that performs basic arithmetic operations: addition, subtraction, multiplication, and division.
+
+Main Flow:
+
+The program prompts the user to enter two operands and an operator (+, -, *, /).
+
+Based on the operator input, it calls the corresponding function.
+
+The result is then printed on the screen.
+
+Functions:
+
+add(a, b) – Returns the sum of a and b.
+
+subtract(a, b) – Returns the difference of a and b.
+
+multiply(a, b) – Returns the product of a and b.
+
+divide(a, b) – Returns the result of a divided by b (with a check for divide-by-zero).
+
+Code Structure:
+
+main() handles user input and calls functions.
+
+Functions are modular, making it easier to test or extend.
+
+It uses switch-case to determine the operation based on user input.
+
